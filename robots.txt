@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://duoaoqiu.github.io/dianyingtiae/sitemap.xml
